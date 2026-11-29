@@ -7,11 +7,15 @@ import net.minecraft.core.util.helper.Color;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.Unique;
 
 import java.nio.ByteBuffer;
 
 @Mixin(TessellatorTerrainImpl.class)
 public abstract class TessellatorTerrainImplAlignment {
+
+	@Unique
+	private static final int ALIGNED_SIZE = 32;
 
 	@Shadow
 	private double offsetX;
@@ -50,6 +54,11 @@ public abstract class TessellatorTerrainImplAlignment {
 
 	@WrapMethod(method = "addVertex")
 	private void spike$alignedAddVertex(double x, double y, double z, Operation<Void> original) {
+		if (this.vertSize != ALIGNED_SIZE) {
+			original.call(x, y, z);
+			return;
+		}
+
 		this.checkIsDrawing();
 		this.data.resizeIfNeeded(256);
 		ByteBuffer buffer = this.data.getBuffer();
