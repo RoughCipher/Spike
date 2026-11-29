@@ -8,9 +8,7 @@
 		"RoughCipher"
 	],
 	"contact": {
-		"homepage": "https://github.com/RoughCipher",
 		"sources": "https://github.com/RoughCipher/Spike",
-		"issues": "https://github.com/RoughCipher/Spike/issues",
 		"telegram": "https://t.me/RoughCipher"
 	},
 	"license": "MIT",

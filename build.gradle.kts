@@ -206,7 +206,7 @@ tasks.named<io.github.NeRdTheNed.JarTighten.JarTightenTask>("jartighten") {
 	removeTimestamps.set(true)
 	removeComments.set(true)
 	removeExtra.set(true)
-	removeDirectoryEntries.set(true)
+	removeDirectoryEntries.set(false) // break BTA Lang.
 	deduplicateEntries.set(true)
 	sortEntries.set(true)
 	recursiveStore.set(true)
