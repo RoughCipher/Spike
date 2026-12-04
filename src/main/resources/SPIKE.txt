@@ -25,6 +25,7 @@ Optimizations:
 
 Server side
 Features:
+- Dynamic MOTD
 - Spectator players are not sent to non-spectators. Works even for clients without Spike.
 
 Fix:

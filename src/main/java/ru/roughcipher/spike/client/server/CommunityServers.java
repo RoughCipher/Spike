@@ -12,8 +12,9 @@ import java.util.UUID;
 public final class CommunityServers {
 
 	private static final String[] ADDRESSES = {
-		"pl1.nuvira.su:24018",
-		"stevecraft.mcserver.us",
+		"pl1.nuvira.su:24018", // Elektroizolyator
+		"stevecraft.mcserver.us", // SteveCraft
+		"btanarchy.com", // Better Than Anarchy
 	};
 
 	private CommunityServers() {

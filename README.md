@@ -15,4 +15,5 @@ Requirements:
 
 | Mod | Status | Notes |
 |---|:---:|---|
+| HalpLibe | 🟢 |  |
 | Better With Shaders 0.0.1/0.0.1a | 🟡 | Spike terrain alignment fix is disabled while BWS is present, so on GPU drivers that require 4 byte OpenGL attribute alignment performance can drop significantly. |
