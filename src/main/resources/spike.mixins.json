@@ -71,6 +71,7 @@
     "server.spawnchunks.SpawnChunkKeepAlive",
     "server.spectator.SpectatorGamemodeRefresh",
     "server.spectator.SpectatorHideFromTracker",
-    "server.motd.PacketHandlerLoginDynamicMotd"
+    "server.motd.PacketHandlerLoginDynamicMotd",
+    "server.seed.PacketHandlerLoginHideSeed"
   ]
 }

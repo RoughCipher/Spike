@@ -15,6 +15,7 @@ public final class SpikeConfig {
 
 	public static boolean spawnChunks = false;
 	public static int simulationDistance = 8;
+	public static boolean hideSeed = false;
 	public static boolean motdDynamic = false;
 	public static int motdIntervalSeconds = 5;
 	public static List<String> motdLines = List.of();
@@ -26,6 +27,7 @@ public final class SpikeConfig {
 		TomlConfigHandler config = createConfig();
 		spawnChunks = config.getBoolean("spawn-chunks");
 		simulationDistance = Math.max(2, Math.min(16, config.getInt("simulation-distance")));
+		hideSeed = config.getBoolean("hide-seed");
 		motdDynamic = config.getBoolean("motd-dynamic");
 		motdIntervalSeconds = Math.max(1, config.getInt("motd-interval-seconds"));
 		motdLines = readMotdLines(config);
@@ -84,6 +86,14 @@ public final class SpikeConfig {
 			Chunk radius around each player for random ticks, weather, cave sounds
 			and mob spawn. Default 8. Range 2-16.""",
 			8
+		);
+		defaults.addEntry(
+			"hide-seed",
+			"""
+			Server only.
+			When true, world seed is not sent to players.
+			/seed command still works for admins.""",
+			false
 		);
 		defaults.addEntry(
 			"motd-dynamic",
