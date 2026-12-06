@@ -52,7 +52,10 @@
     "client.optimization.glalignment.TessellatorTerrainImplAlignment",
     "client.spectator.SpectatorInvisibility",
     "client.spectator.SpectatorPlayerShadow",
-    "client.spectator.SpectatorRenderAlpha"
+    "client.spectator.SpectatorRenderAlpha",
+    "client.net.PacketHandlerClientClearViewDistance",
+    "client.viewdistance.WorldRendererClampFarPlane",
+    "client.viewdistance.RenderGlobalClampDistance"
   ],
   "server": [
     "server.SafePlayerManagerTick",
@@ -72,6 +75,7 @@
     "server.spectator.SpectatorGamemodeRefresh",
     "server.spectator.SpectatorHideFromTracker",
     "server.motd.PacketHandlerLoginDynamicMotd",
-    "server.seed.PacketHandlerLoginHideSeed"
+    "server.seed.PacketHandlerLoginHideSeed",
+    "server.viewdistance.PlayerListSendViewDistance"
   ]
 }
