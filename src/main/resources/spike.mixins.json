@@ -17,6 +17,9 @@
     "core.fix.lang.LanguageModLangs",
     "core.fix.weather.WeatherChunkLoadEffectSafe",
     "core.fix.worldgen.LeafDecayRadius",
+    "core.furnace.TileEntityFurnaceBlastEternalNetherrack",
+    "core.furnace.TileEntityFurnaceEternalNetherrack",
+    "core.furnace.TileEntityTrommelEternalNetherrack",
     "core.optimization.OptimizeNextTickList",
     "core.optimization.PacketBlockRegionUpdateFast",
     "core.optimization.SharedEntityRandom",
@@ -39,6 +42,7 @@
     "client.fix.window.ShaderVersionDowngradeInternal",
     "client.gui.ScreenSelectServerCommunityTab",
     "client.gui.ServerManagerNoCommunityHistory",
+    "client.net.PacketHandlerClientClearViewDistance",
     "client.optimization.CameraFrustumCubeInFrustumFix",
     "client.optimization.ChunkBlocksUpdateBatch",
     "client.optimization.LimitNearChunkRebuilds",
@@ -53,9 +57,8 @@
     "client.spectator.SpectatorInvisibility",
     "client.spectator.SpectatorPlayerShadow",
     "client.spectator.SpectatorRenderAlpha",
-    "client.net.PacketHandlerClientClearViewDistance",
-    "client.viewdistance.WorldRendererClampFarPlane",
-    "client.viewdistance.RenderGlobalClampDistance"
+    "client.viewdistance.RenderGlobalClampDistance",
+    "client.viewdistance.WorldRendererClampFarPlane"
   ],
   "server": [
     "server.SafePlayerManagerTick",
@@ -68,14 +71,14 @@
     "server.fix.command.Unban",
     "server.fix.worldgen.FixWorldTypeGroupSelection",
     "server.fix.worldgen.RecursiveChunkGen",
+    "server.motd.PacketHandlerLoginDynamicMotd",
     "server.optimization.AsyncChunkGeneration",
     "server.optimization.ChunkSendByDistance",
+    "server.seed.PacketHandlerLoginHideSeed",
     "server.spawnchunks.SpawnAreaPrep",
     "server.spawnchunks.SpawnChunkKeepAlive",
     "server.spectator.SpectatorGamemodeRefresh",
     "server.spectator.SpectatorHideFromTracker",
-    "server.motd.PacketHandlerLoginDynamicMotd",
-    "server.seed.PacketHandlerLoginHideSeed",
     "server.viewdistance.PlayerListSendViewDistance"
   ]
 }
