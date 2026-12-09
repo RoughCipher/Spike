@@ -9,6 +9,7 @@
     "minVersion": "0.5.5"
   },
   "mixins": [
+    "core.fix.FireExtinguishWrongBlockFix",
     "core.fix.SpectatorMuteFall",
     "core.fix.SpectatorMuteSteps",
     "core.fix.SpectatorNoBlockCollision",

@@ -13,6 +13,7 @@ Features:
 - MixinExtras 0.5.5
 
 Fix:
+- Fire extinguish no longer remove wrong block (Fire Striker spam exploit).
 - "Eternal light" Netherrack can now also be used, in addition to cobbled netherrack.
 - Cocoa beans are growing again and harvest when fully grown.
 - Languages from mods (any except en_US) are loaded again.
